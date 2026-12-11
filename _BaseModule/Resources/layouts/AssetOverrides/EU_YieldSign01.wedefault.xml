@@ -83,8 +83,11 @@
             <colorMask3>FFFFFF</colorMask3>
           </defaultStyle>
         </self>
+        <updateGroup>0x00000000</updateGroup>
       </children>
+      <updateGroup>0x00000000</updateGroup>
     </children>
+    <updateGroup>0x00000000</updateGroup>
   </children>
   <hideMesh>0</hideMesh>
 </WELayout>

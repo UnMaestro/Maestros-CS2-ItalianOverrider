@@ -31,7 +31,7 @@ This Overrider uses the Traffic Type Spain Font. Can be found [here](https://www
 
 ##  Credits and Special Thanks
 - To **Klyte45** for the WriteEverywhere mod.
-- **Klyte45**s [Vanilla Theme Override Mod](https://mods.paradoxplaza.com/mods/106877/Windows), without that I would have lost my mind.
+- **Klyte45**s [Vanilla Theme Override Mod](https://mods.paradoxplaza.com/mods/106877/Windows)
 
 ---
 

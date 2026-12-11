@@ -153,6 +153,7 @@
         </children>
         <variable key="target" value="side" />
       </children>
+      <updateGroup>0x00000000</updateGroup>
     </children>
   </children>
   <hideMesh>0</hideMesh>

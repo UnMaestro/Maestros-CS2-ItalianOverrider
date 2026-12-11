@@ -15,6 +15,7 @@
         <smoothness>0</smoothness>
       </decalStyle>
     </self>
+    <updateGroup>0x00000000</updateGroup>
   </children>
   <hideMesh>0</hideMesh>
 </WELayout>

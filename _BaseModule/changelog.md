@@ -1,1 +1,3 @@
-Compatibility for game update 1.5.2f1
+# v1.1.0
+## Changes
+- Layouts got updated to fit with the new Layout System

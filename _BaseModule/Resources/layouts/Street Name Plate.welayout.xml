@@ -113,5 +113,7 @@
       </self>
     </children>
     <variable key="inverted" />
+    <updateGroup>0x00000000</updateGroup>
   </children>
+  <updateGroup>0x00000000</updateGroup>
 </WELayout>
